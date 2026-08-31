@@ -1,0 +1,44 @@
+name: dvld_app
+description: "DVLD - Driving Vehicle License Department mobile app"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Networking
+  dio: ^5.4.3+1
+
+  # Routing
+  go_router: ^14.2.0
+
+  # Local secure storage (login session)
+  flutter_secure_storage: ^9.2.2
+
+  # Images
+  image_picker: ^1.1.2
+  cached_network_image: ^3.3.1
+
+  # Fonts / UI
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
